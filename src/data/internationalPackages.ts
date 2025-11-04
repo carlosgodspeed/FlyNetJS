@@ -1,0 +1,31 @@
+export const internationalPackages = [
+  {
+    id: 1,
+    image: "/images/int-newyork.jpg",
+    title: "New York",
+    departureDate: "26/11/24",
+    returnDate: "03/12/24",
+    price: "BRL 2.533,27",
+    recommended: true,
+    hasConnection: true,
+  },
+  {
+    id: 2,
+    image: "/images/int-santiago.jpg",
+    title: "Santiago do Chile",
+    departureDate: "26/11/24",
+    returnDate: "03/12/24",
+    price: "BRL 958,36",
+    recommended: true,
+  },
+  {
+    id: 3,
+    image: "/images/int-london.jpg",
+    title: "Londres",
+    departureDate: "26/11/24",
+    returnDate: "03/12/24",
+    price: "BRL 1.571,35",
+    recommended: true,
+    hasConnection: true,
+  },
+];

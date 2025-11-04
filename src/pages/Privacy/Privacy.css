@@ -1,0 +1,68 @@
+.privacy-page {
+  min-height: 100vh;
+  background-color: var(--background);
+}
+
+.privacy-section {
+  padding: 4rem 1rem;
+}
+
+.privacy-container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.privacy-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.privacy-header h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--foreground);
+  margin-bottom: 1rem;
+}
+
+@media (min-width: 768px) {
+  .privacy-header h1 {
+    font-size: 3rem;
+  }
+}
+
+.privacy-header p {
+  font-size: 1.125rem;
+  color: var(--muted-foreground);
+}
+
+.privacy-content {
+  background-color: rgba(var(--card-rgb), 0.5);
+  -webkit-backdrop-filter: blur(6px); /* ✅ Suporte Safari */
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(var(--border-rgb), 0.5);
+  border-radius: 1rem;
+  padding: 2rem;
+}
+
+/* Fallback se o Safari não suportar blur */
+@supports not ((-webkit-backdrop-filter: none) or (backdrop-filter: none)) {
+  .privacy-content {
+    background-color: rgba(var(--card-rgb), 0.85); /* um pouco mais opaco */
+  }
+}
+
+.privacy-content > div + div {
+  margin-top: 2rem;
+}
+
+.privacy-content h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--foreground);
+  margin-bottom: 1rem;
+}
+
+.privacy-content p {
+  color: var(--muted-foreground);
+  line-height: 1.6;
+}

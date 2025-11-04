@@ -1,0 +1,74 @@
+/* === RESET GERAL === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* === PÁGINA === */
+.flights {
+  min-height: 100vh;
+  background-color: var(--background, #fff);
+}
+
+/* === CONTAINER === */
+.container {
+  max-width: 960px; /* equivalente a max-w-6xl */
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+/* === SEÇÃO === */
+.flights-section {
+  padding: 4rem 1rem;
+}
+
+/* === CABEÇALHO === */
+.flights-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.flights-title {
+  font-size: 2.25rem; /* 4xl */
+  line-height: 2.5rem;
+  font-weight: 700;
+  color: var(--foreground, #111);
+  margin-bottom: 1rem;
+}
+
+@media (min-width: 768px) {
+  .flights-title {
+    font-size: 3rem; /* 5xl */
+    line-height: 1.2;
+  }
+}
+
+.flights-subtitle {
+  font-size: 1.125rem;
+  color: #6b7280;
+}
+
+/* === CARD PRINCIPAL === */
+.flights-card {
+  background-color: rgba(255, 255, 255, 0.6);
+  background-image: linear-gradient(
+    rgba(255, 255, 255, 0.7),
+    rgba(255, 255, 255, 0.5)
+  );
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-radius: 1rem;
+  padding: 2rem;
+
+  /* Compatibilidade Safari */
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.flights-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.1);
+}

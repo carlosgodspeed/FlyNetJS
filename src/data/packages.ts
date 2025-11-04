@@ -1,0 +1,31 @@
+export const packages = [
+  {
+    id: 1,
+    image: "/images/package-1.jpg",
+    title: "Maragogi All Inclusive",
+    description: "Pacote completo com voo, hotel 5 estrelas all inclusive e transfer",
+    duration: "5 dias / 4 noites",
+    includes: ["Voo ida e volta", "Hotel All Inclusive", "Passeios inclusos"],
+    price: "BRL 3.890,00",
+    recommended: true,
+  },
+  {
+    id: 2,
+    image: "/images/package-2.jpg",
+    title: "Campos do Jordão Romântico",
+    description: "Final de semana especial com hotel boutique e passeios pela serra",
+    duration: "3 dias / 2 noites",
+    includes: ["Hotel Boutique", "Passeios turísticos", "Jantar especial"],
+    price: "BRL 1.650,00",
+    recommended: true,
+  },
+  {
+    id: 3,
+    image: "/images/package-3.jpg",
+    title: "Ouro Preto Histórico",
+    description: "Imersão cultural com guias especializados e hospedagem em casarão colonial",
+    duration: "4 dias / 3 noites",
+    includes: ["Voo ida e volta", "Hotel histórico", "Passeios guiados"],
+    price: "BRL 2.340,00",
+  },
+];

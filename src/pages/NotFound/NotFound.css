@@ -1,0 +1,53 @@
+/* Página principal */
+.notfound-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--background);
+  padding: 1rem;
+}
+
+/* Conteúdo centralizado */
+.notfound-content {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  max-width: 600px;
+}
+
+/* Título principal */
+.notfound-content h1 {
+  font-size: 4rem;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+/* Subtítulo */
+.notfound-content h2 {
+  font-size: 1.875rem;
+  font-weight: 600;
+  color: var(--foreground);
+}
+
+/* Texto informativo */
+.notfound-content p {
+  color: var(--muted-foreground);
+  max-width: 500px;
+  margin: 0 auto;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+/* Botão */
+.notfound-btn {
+  background-color: var(--accent);
+  color: var(--accent-foreground);
+  transition: background-color 0.2s ease;
+  margin-top: 0.5rem;
+}
+
+.notfound-btn:hover {
+  background-color: rgba(var(--accent-rgb), 0.9);
+}
