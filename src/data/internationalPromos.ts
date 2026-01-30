@@ -1,0 +1,32 @@
+export const internationalPromos = [
+  {
+    id: 1,
+    image: "https://images.unsplash.com/photo-1499856871958-5b9627545d1a?w=800",
+    title: "Paris Romântica",
+    description: "Cidade das luzes com passeios inclusos",
+    duration: "7 dias e 6 noites",
+    price: "R$ 8.990",
+    includes: ["Voo ida e volta", "Hotel 4 estrelas", "Passeio Torre Eiffel"],
+    promotion: true,
+  },
+  {
+    id: 2,
+    image: "https://images.unsplash.com/photo-1534430480872-3498386e7856?w=800",
+    title: "Orlando Mágico",
+    description: "Parques Disney e Universal inclusos",
+    duration: "10 dias e 9 noites",
+    price: "R$ 12.490",
+    includes: ["Voo ida e volta", "Hotel próximo parques", "Ingressos 4 parques"],
+    promotion: true,
+  },
+  {
+    id: 3,
+    image: "https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?w=800",
+    title: "Itália Clássica",
+    description: "Roma, Florença e Veneza",
+    duration: "12 dias e 11 noites",
+    price: "R$ 15.890",
+    includes: ["Voo ida e volta", "Hotéis 4 estrelas", "Trem entre cidades"],
+    promotion: true,
+  },
+];
